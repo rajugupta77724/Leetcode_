@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rajugupta77724/Leetcode_/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/rajugupta77724/Leetcode_/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/rajugupta77724/Leetcode_/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rajugupta77724/Leetcode_/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/rajugupta77724/Leetcode_/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/rajugupta77724/Leetcode_/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Number Theory
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rajugupta77724/Leetcode_/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajugupta77724/Leetcode_/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/rajugupta77724/Leetcode_/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rajugupta77724/Leetcode_/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/rajugupta77724/Leetcode_/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/rajugupta77724/Leetcode_/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
